@@ -21,7 +21,8 @@ I am a passionate **MERN Stack Developer** dedicated to building robust, scalabl
 | :--- | :--- |
 | **Frontend** | React, Next.js, Redux, JavaScript, SCSS, HTML5, CSS3 |
 | **Backend** | Node.js, Express.js, TypeScript |
-| **Database** | MongoDB |
+| **Databases** | MongoDB, Redis, PostgreSQL |
+| **ODM/ORM** | Mongoose, Prisma ORM |
 | **Real-time** | Socket.IO |
 | **GenAI** | AI API, LangChain (basics), RAG, Embeddings, Prompt Engineering |
 | **Tools** | Git, GitHub, Postman, VS Code |
