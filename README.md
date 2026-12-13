@@ -121,7 +121,7 @@ An intelligent conversational platform with real-time communication and streamed
 
 **Tech:** React, Redux, Node.js, MongoDB, Socket.IO, GenAI
 
-### 📊 LeadNest — Multi-Tenant Lead Management Platform
+### 📊 [LeadNest — Multi-Tenant Lead Management Platform](https://github.com/SaumyaSindhu/LeadNest)
 
 A SaaS platform that helps businesses capture and manage customer leads through embeddable widgets.
 
