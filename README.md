@@ -23,15 +23,7 @@ Full-Stack Developer | Backend Engineering | Cloud & Generative AI
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech student at Guru Gobind Singh Indraprastha University (2024–2028), passionate about building scalable, reliable, and intelligent software systems.
-
-- 💻 Building full-stack applications with modern technologies.
-- ⚙️ Interested in backend engineering, microservices and distributed systems.
-- ☁️ Working with Docker, Kubernetes and cloud-native infrastructure.
-- 🤖 Exploring Generative AI, AI agents and LLM orchestration.
-- 🧠 Strengthening my knowledge of DSA and System Design.
-- 🌱 Always learning, building and solving real-world problems.
-- 💼 Open to Software Engineering and Full-Stack Development internships.
+I'm Saumya Sindhu, a B.Tech IoT student at GGSIPU (2024–2028). I build full-stack applications with an emphasis on backend architecture, cloud-native infrastructure and AI integrations. I'm currently strengthening my skills in system design and data structures, and exploring software engineering internships.
 
 ---
 
