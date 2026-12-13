@@ -32,25 +32,39 @@ I'm Saumya Sindhu, a B.Tech IoT student at GGSIPU (2024–2028). I build full-st
 
 ## GitHub activity
 
-<!-- Replace YOUR_GITHUB_USERNAME with your exact GitHub username throughout this file. -->
+<!-- Replace SaumyaSindhu with your exact GitHub username throughout this file. -->
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=SaumyaSindhu&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaumyaSindhu&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&amp;theme=transparent&amp;hide_border=true" alt="Contribution streak">
+  <img src="https://streak-stats.demolab.com?user=SaumyaSindhu&amp;theme=transparent&amp;hide_border=true" alt="Contribution streak">
 </p>
 
-<!-- Enable this section after the github-snake workflow succeeds.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg" alt="Animated contribution snake" width="100%">
-</picture>
--->
+
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/SaumyaSindhu/github-snake/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/SaumyaSindhu/github-snake/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/SaumyaSindhu/github-snake/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
+</p>
+
 
 ## Connect
 
-[GitHub](https://github.com/YOUR_GITHUB_USERNAME) · Open to software engineering internships and technical collaborations.
+[GitHub](https://github.com/SaumyaSindhu) · Open to software engineering internships and technical collaborations.
 
 <!-- Add your verified LinkedIn and portfolio links here. -->
